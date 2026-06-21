@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>BoxShare - Documentación</title>
+</head>
+
+<body>
+
+<h1>BoxShare</h1>
+
+<p>
+BoxShare es una herramienta de captura de pantalla desarrollada para permitir la selección de áreas específicas de la pantalla y guardar imágenes con diferentes niveles de calidad.
+</p>
+
+<h2>Descripción general</h2>
+
+<p>
+El sistema BoxShare está compuesto por dos módulos principales:
+</p>
+
+<ul>
+<li>BoxShareSettings: interfaz de configuración del usuario</li>
+<li>BoxShare: motor de captura de pantalla</li>
+</ul>
+
+<p>
+El usuario interactúa con BoxShareSettings para definir parámetros como la calidad de imagen y el nombre del archivo de salida.
+Posteriormente, el sistema inicia BoxShare para realizar la captura.
+</p>
+
+<h2>Funcionamiento</h2>
+
+<p>
+El proceso de captura se realiza mediante selección manual de un área de pantalla.
+El sistema utiliza coordenadas absolutas del monitor para delimitar la región seleccionada.
+</p>
+
+<p>
+Una vez definida el área, la imagen es capturada y procesada según el nivel de calidad seleccionado.
+</p>
+
+<h2>Niveles de calidad</h2>
+
+<ul>
+<li>Alta: resolución original sin reducción</li>
+<li>Media: reducción aproximada del 30%</li>
+<li>Baja: reducción aproximada del 60%</li>
+</ul>
+
+<h2>Salida del archivo</h2>
+
+<p>
+El archivo generado se guarda en formato PNG por defecto.
+El nombre del archivo puede ser definido por el usuario desde la configuración.
+</p>
+
+<h2>Componentes del sistema</h2>
+
+<h3>BoxShareSettings</h3>
+<p>
+Módulo encargado de la configuración inicial del sistema.
+Permite seleccionar la calidad de captura y lanzar el proceso principal.
+</p>
+
+<h3>BoxShare</h3>
+<p>
+Módulo encargado de la captura de pantalla.
+Permite seleccionar un área específica mediante interfaz gráfica.
+</p>
+
+<h2>Dependencias</h2>
+
+<ul>
+<li>Python 3.x</li>
+<li>tkinter</li>
+<li>mss</li>
+<li>Pillow (PIL)</li>
+</ul>
+
+<h2>Formato de icono</h2>
+
+<p>
+El sistema puede utilizar un archivo de icono denominado "camera.ico" para personalización de la interfaz.
+</p>
+
+<h2>Autor</h2>
+
+<p>
+Missa Inc
+</p>
+
+<h2>Conclusión</h2>
+
+<p>
+BoxShare es una herramienta ligera diseñada para capturas de pantalla rápidas con control de calidad y selección manual de área.
+Su arquitectura modular permite separar configuración y ejecución del sistema.
+</p>
+
+</body>
+</html>
